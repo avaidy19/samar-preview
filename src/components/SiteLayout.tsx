@@ -25,7 +25,7 @@ export function SiteLayout() {
 
   return (
     <div className="site-shell">
-      <a className="skip-link" href="#main-content">Skip to content</a>
+      <a className="skip-link" href="#main-content" onClick={(event) => { event.preventDefault(); document.getElementById('main-content')?.focus(); }}>Skip to content</a>
       <Header {...actions} />
       <main id="main-content" tabIndex={-1}><Outlet context={actions} /></main>
     </div>
