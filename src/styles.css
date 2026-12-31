@@ -134,8 +134,13 @@ img { display: block; }
   .menu-toggle span { font-size: 18.05px; }
   .header-contact { display: none; }
   .navigation { display: none; width: 100%; order: 3; padding: 8px 0; }
-  .navigation.is-open { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; }
-  .navigation > :nth-child(n) { padding: 12px; font-size: 16px; }
+  .navigation.is-open { display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 4px 18px; background: #fff; border: 1px solid #192b6112; border-radius: 12px; box-shadow: 0 6px 20px #192b6106; }
+  .navigation > :nth-child(n) { position: relative; padding: 13px 0 13px 16px; font-size: 15px; line-height: 22px; border-radius: 0; }
+  .navigation a + a { border-top: 1px solid #192b610d; }
+  .navigation a:hover, .navigation a:focus-visible { color: var(--orange); background: var(--ivory); }
+  .navigation a.active { background: transparent; color: var(--orange); }
+  .navigation a.active::before { content: ''; position: absolute; left: 0; top: 50%; width: 4px; height: 16px; transform: translateY(-50%); border-radius: 2px; background: var(--orange); }
+  .menu-toggle[aria-expanded="true"] { background: white; border-color: #192b6126; }
   .hero { padding-top: 32px; padding-bottom: 32px; }
   .hero h1, .hero-home h1 { font-size: clamp(28.88px, 5.23vw, 41.51px); }
   .hero-description { font-size: 17.15px; }
