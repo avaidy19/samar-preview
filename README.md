@@ -16,7 +16,7 @@ Open the local URL printed by Vite. `npm run build` type-checks and creates `dis
 
 - `/` — home (`/home` redirects here)
 - `/microscopy` — microscopy partners
-- `/thin-film-coating` — coating and characterisation solutions
+- `/thin-film-coating` — coating and characterization solutions
 - `/about` — company background, expertise and support approach
 - `/contact` — contact details and enquiry panel
 

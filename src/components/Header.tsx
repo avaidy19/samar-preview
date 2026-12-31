@@ -23,6 +23,7 @@ export function Header({ onContact }: HeaderProps) {
         <NavLink to="/" end onClick={closeMenu}>Home</NavLink>
         <NavLink to="/microscopy" onClick={closeMenu}>Microscopy</NavLink>
         <NavLink to="/thin-film-coating" onClick={closeMenu}>Coating</NavLink>
+        <NavLink to="/resources" onClick={closeMenu}>Resources</NavLink>
         <NavLink to="/about" onClick={closeMenu}>About us</NavLink>
       </nav>
       <Button className="header-contact" onClick={onContact}>Contact our team</Button>

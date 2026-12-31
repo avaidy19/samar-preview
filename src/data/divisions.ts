@@ -16,7 +16,7 @@ export const divisions: Division[] = [
     destination: '/microscopy', variant: 'microscopy',
   },
   {
-    category: 'BUILD WITH PRECISION', title: 'Thin film Coating &\nCharacterisation',
+    category: 'BUILD WITH PRECISION', title: 'Thin film Coating &\nCharacterization',
     description: 'Discover atomic layer deposition,\nsputter coating and precursor\nsolutions.',
     image: `${import.meta.env.BASE_URL}images/coating-texture.jpg`, linkLabel: 'Explore coating',
     destination: '/thin-film-coating', variant: 'coating',

@@ -13,7 +13,8 @@ export function SiteLayout() {
 
   useEffect(() => {
     const page = pathname === '/' ? 'Home' : pathname === '/microscopy' ? 'Microscopy'
-      : pathname === '/thin-film-coating' ? 'Thin Film Coating & Characterisation'
+      : pathname === '/thin-film-coating' ? 'Thin Film Coating & Characterization'
+      : pathname === '/resources' ? 'Resources'
       : pathname === '/contact' ? 'Contact' : pathname === '/about' ? 'About us' : 'Page not found';
     document.title = `${page} | Samar Instruments`;
     if (previousPath.current !== pathname) {
