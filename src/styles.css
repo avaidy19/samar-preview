@@ -342,3 +342,57 @@ img { display: block; }
 
 .founder-linkedin { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; padding-block: 6px; font-size: 13px; font-weight: 500; color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
 .founder-linkedin:hover { color: var(--orange); }
+
+/* Customer map with inline city popups. */
+.customers-section { margin-top: 32px; }
+.customers-heading { text-align: center; margin-bottom: 16px; }
+.customers-heading .eyebrow { color: var(--orange); margin-bottom: 8px; }
+.customers-heading h2 { font-size: 29px; line-height: 1.25; letter-spacing: -.7px; font-weight: 500; }
+.customer-map-panel { max-width: 560px; margin-inline: auto; padding: 12px; background: #eef5fa; border: 1px solid #192b6114; border-radius: 20px; }
+.customer-map { position: relative; width: 100%; aspect-ratio: 1; }
+.customer-map svg { width: 100%; height: 100%; display: block; }
+.customer-map-outline { fill: #d4e5f1; stroke: #9db7ca; stroke-width: 1.2; stroke-linejoin: round; }
+.customer-map-leader { fill: none; stroke: var(--orange); stroke-width: 1; opacity: .65; }
+.customer-map-dot { fill: var(--orange); stroke: white; stroke-width: 2; }
+.customer-map-dot.is-selected { fill: var(--navy); }
+.customer-map-hit { cursor: pointer; }
+.customer-map-label { position: absolute; transform: translate(-50%, -50%); display: flex; align-items: center; gap: 5px; padding: 7px 8px; border: 1px solid #192b611a; border-radius: 7px; color: var(--navy); background: #fff; font-size: 11px; line-height: 16px; font-weight: 500; white-space: nowrap; box-shadow: 0 2px 6px #192b6108; }
+.customer-map-label span { color: var(--orange); font-size: 10px; }
+.customer-map-label:hover { border-color: var(--orange); z-index: 2; }
+.customer-map-label.is-selected { color: white; background: var(--navy); border-color: var(--navy); z-index: 1; }
+.customer-map-label.is-selected span { color: #ffd1b8; }
+.customer-map-label:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; z-index: 3; }
+.customer-map-country { position: absolute; left: 58%; top: 43%; color: #536e85; font-size: 10px; letter-spacing: 4px; pointer-events: none; }
+.customer-map-note { text-align: center; color: var(--muted); font-size: 10px; line-height: 1.5; margin: 0 4px 6px; }
+.customer-map-popup { position: absolute; z-index: 5; transform: translateX(-50%); width: min(260px, calc(100% - 24px)); padding: 14px 16px; background: white; border: 1px solid #192b6120; border-radius: 12px; box-shadow: 0 8px 28px #192b6126; }
+.customer-popup-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.customer-popup-heading h3 { margin: 0; font-size: 16px; font-weight: 600; }
+.customer-popup-heading button { border: 0; background: transparent; color: var(--navy); font-size: 24px; width: 32px; height: 32px; }
+.customer-map-popup ul { padding: 0; margin: 8px 0 0; list-style: none; }
+.customer-map-popup li { padding: 7px 0; font-size: 13px; line-height: 1.5; border-top: 1px solid #192b6112; }
+@media (max-width: 420px) {
+  .customer-map-panel { padding: 4px; }
+  .customer-map-label { padding: 5px; gap: 3px; font-size: 10px; }
+  .customer-map-popup { left: 50% !important; }
+  .customers-heading h2 { font-size: 26px; }
+}
+
+/* Pair existing content with the map instead of leaving wide empty gutters. */
+.about-work-customers { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: stretch; }
+.about-work-customers .about-approach { padding: 24px; }
+.about-work-customers .about-steps { grid-template-columns: 1fr; gap: 18px; }
+.about-work-customers .about-steps article { position: relative; padding: 14px 0 0 30px; }
+.about-work-customers .about-step-number { position: absolute; left: 0; top: 18px; }
+.about-work-customers .about-steps h3 { margin-top: 0; }
+.about-work-customers .customers-section { margin-top: 0; min-width: 0; padding: 24px 12px 8px; border-radius: 20px; background: #eef5fa; }
+.about-work-customers .customers-heading { text-align: left; padding-inline: 12px; margin-bottom: 0; }
+.about-work-customers .customer-map-panel { padding: 0; border: 0; background: transparent; }
+.about-work-customers .customer-map { max-width: 430px; margin-inline: auto; }
+@media (max-width: 900px) {
+  .about-work-customers { grid-template-columns: 1fr; gap: 20px; }
+}
+
+@media (min-width: 901px) {
+  .about-work-customers .about-approach { display: flex; flex-direction: column; }
+  .about-work-customers .about-steps { flex: 1; grid-template-rows: repeat(3, 1fr); }
+}

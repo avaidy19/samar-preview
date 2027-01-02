@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 
 const pages = [
   { path: '/', heading: 'Your research vision.', images: ['microscopy-texture.jpg', 'coating-texture.jpg'], cards: 2 },
-  { path: '/microscopy', heading: 'A closer look.', images: ['semplor.jpg', 'magus.jpg', 'technorg-linda.jpg', 'denssolutions.jpg'], cards: 4 },
+  { path: '/microscopy', heading: 'A closer look.', images: ['semplor.jpg', 'magus.jpg', 'technoorg.png', 'denssolutions.jpg'], cards: 4 },
   { path: '/thin-film-coating', heading: 'The right film.', images: ['ald.png', 'sputter.png', 'plasma-ald.jpg', 'mechanical-testing.jpg'], cards: 4 },
 ];
 

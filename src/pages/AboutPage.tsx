@@ -1,3 +1,4 @@
+import { CustomersSection } from '../components/CustomersSection';
 import { FounderNote } from '../components/FounderNote';
 import { ContactSupport } from '../components/Support';
 import { useSiteActions } from '../components/SiteLayout';
@@ -20,7 +21,10 @@ export function AboutPage() {
       <div className="about-story-copy"><p>We’re a team of experienced people working together to serve the analytical instrumentation needs of research and quality control.</p><p>Our experience spans the simplest spectroscope to electron microscopes. We understand that choosing, ordering, installing and running equipment is a significant undertaking. Our role is to help make it simpler.</p></div>
     </section>
     <FounderNote />
+    <div className="about-work-customers">
     <section className="about-approach" aria-labelledby="approach-title"><p className="eyebrow">HOW WE WORK</p><h2 id="approach-title">With you at every step.</h2><div className="about-steps">{steps.map((step, index) => <article key={step.title}><span className="about-step-number">0{index + 1}</span><h3>{step.title}</h3><p>{step.text}</p></article>)}</div></section>
+    <CustomersSection />
+    </div>
     <ContactSupport message="Let’s find the right system for your research." onContact={onContact} />
   </div>;
 }

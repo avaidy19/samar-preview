@@ -25,10 +25,10 @@ export const microscopyProducts: Product[] = [
     linkLabel: 'Explore MAGUS', destination: 'https://magusmicro.com/', variant: 'microscopy',
   },
   {
-    id: 'technorg-linda', category: 'SAMPLE PREPARATION', title: 'Technorg Linda',
+    id: 'technoorg-linda', category: 'SAMPLE PREPARATION', title: 'Technoorg Linda',
     description: 'Ion milling and mechanical\npreparation for TEM and SEM samples.',
-    image: `${import.meta.env.BASE_URL}images/technoorg.png`, imageAlt: 'Technorg Linda ion milling and sample preparation system',
-    linkLabel: 'Explore Technorg Linda', destination: 'https://www.technoorg.hu/products/', variant: 'microscopy',
+    image: `${import.meta.env.BASE_URL}images/technoorg.png`, imageAlt: 'Technoorg Linda ion milling and sample preparation system',
+    linkLabel: 'Explore Technoorg Linda', destination: 'https://www.technoorg.hu/products/', variant: 'microscopy',
   },
   {
     id: 'denssolutions', category: 'IN-SITU TEM', title: 'DENSsolutions',
